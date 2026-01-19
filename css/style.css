@@ -343,16 +343,14 @@ p {
 
 .featured-episodes {
   background-color: #1a0b2e;
-  /* Your specific padding values */
   padding: 120px 202px 120px 200px;
 
-  /* Add these two lines to fix alignment issues */
   width: 100%;
-  box-sizing: border-box; /* This ensures padding doesn't "push" the width out */
+  box-sizing: border-box;
 
   display: flex;
   flex-direction: column;
-  align-items: center; /* Centers the "Featured Episodes" title */
+  align-items: center;
 }
 
 .featured-episodes h2 {
@@ -414,6 +412,165 @@ p {
   align-items: center;
   gap: 8px;
   margin-top: auto;
+}
+
+/* Host Section */
+
+.host-section {
+  width: 100%;
+  min-height: 378px;
+  padding: 120px 200px 120px 202px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a0b2e;
+}
+
+.section-title {
+  color: #ffffff;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.host-card {
+  background-color: #351165;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  width: 100%;
+  gap: 30px;
+}
+
+.host-image-container {
+  flex-shrink: 0;
+}
+
+.host-avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.host-content {
+  color: #ffffff;
+}
+
+.host-name {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.host-bio {
+  font-size: 1rem;
+  line-height: 24px;
+  color: #ffffff;
+  margin-bottom: 24px;
+  max-width: 650px;
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid #4a2a75;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icon i {
+  font-size: 18px;
+  background: linear-gradient(to right, #f7e93f 0%, #fb09b4 51%, #9100f8 100%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.social-icon:hover {
+  border-color: #9d50bb;
+  box-shadow: 0 0 15px rgba(157, 80, 187, 0.4);
+  transform: translateY(-3px);
+}
+
+/* Footer Section */
+
+.techwave-footer {
+  width: 100%;
+  min-height: 412px;
+  background: url("../assets/footer-bg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.footer-content {
+  max-width: 800px;
+}
+
+.footer-logo {
+  font-size: 4rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+.footer-logo span {
+  background: linear-gradient(to right, #f7e93f 0%, #fb09b4 51%, #9100f8 100%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+.footer-links i {
+  font-size: 1.2rem;
+}
+
+.copyright {
+  font-size: 1rem;
+  color: #fafafa;
+  margin-top: 20px;
+  line-height: 24px;
+  font-weight: 400;
 }
 
 /* Responsive Design */
@@ -541,5 +698,68 @@ p {
   }
   .featured-episodes {
     padding: 50px;
+  }
+  .host-section {
+    padding: 40px 15px;
+  }
+
+  .section-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+
+  .host-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 24px;
+    gap: 20px;
+  }
+
+  .host-avatar {
+    width: 160px;
+    height: 160px;
+  }
+
+  .host-content {
+    text-align: center;
+  }
+
+  .host-name {
+    font-size: 24px;
+  }
+
+  .host-bio {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .techwave-footer {
+    padding: 60px 20px;
+  }
+
+  .footer-logo {
+    font-size: 2.8rem;
+  }
+
+  .footer-links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .footer-links a {
+    font-size: 1.1rem;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .copyright {
+    font-size: 0.75rem;
+    line-height: 1.5;
   }
 }
