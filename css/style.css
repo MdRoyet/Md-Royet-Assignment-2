@@ -339,6 +339,83 @@ p {
   padding: 16px;
 }
 
+/* Feature Episodes Section */
+
+.featured-episodes {
+  background-color: #1a0b2e;
+  /* Your specific padding values */
+  padding: 120px 202px 120px 200px;
+
+  /* Add these two lines to fix alignment issues */
+  width: 100%;
+  box-sizing: border-box; /* This ensures padding doesn't "push" the width out */
+
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers the "Featured Episodes" title */
+}
+
+.featured-episodes h2 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.episode-grid {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  justify-content: space-around;
+}
+
+.episode-card {
+  background-color: #250d44;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  width: 380px;
+  height: 440px;
+}
+
+.episode-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-content {
+  padding: 24px 24px;
+}
+
+.card-content h3 {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.card-content p {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 24px;
+  color: white;
+}
+
+.video-container iframe {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.duration {
+  color: #00ff88;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+
 /* Responsive Design */
 
 @media screen and (max-width: 576px) {
@@ -430,6 +507,7 @@ p {
 
   #section3 {
     width: 100%;
+    padding: 50px;
   }
 
   .choose-box-container {
@@ -456,5 +534,12 @@ p {
     text-align: left;
     height: auto;
     width: auto;
+  }
+
+  .episode-grid {
+    flex-direction: column;
+  }
+  .featured-episodes {
+    padding: 50px;
   }
 }
