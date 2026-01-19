@@ -199,13 +199,74 @@
 }
 
 .bg-btn-spotify:hover {
-  transform: translateY(-2px);
+  transform: translateY(-4px);
   box-shadow: 0 5px 15px rgba(251, 9, 180, 0.4);
 }
 
 .bg-btn-subscribe:hover {
   background: rgba(0, 255, 163, 0.05);
   box-shadow: 0 0 15px rgba(0, 255, 163, 0.3);
+  transform: translateY(-4px);
+}
+
+/* About the Podcast Section */
+
+#podcast {
+  background-color: #1a0b2e;
+  min-height: 646px;
+  padding: 50px 200px 120px 200px;
+  width: 100%;
+}
+
+.podcast-container {
+  flex-direction: column;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  text-align: center;
+}
+
+.about-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.podcast-description {
+  color: #ffffff;
+  width: 1200px;
+  height: 148px;
+  font-size: 1rem;
+  font-weight: 300;
+}
+
+.horizontal-rule {
+  width: 1200px;
+  margin-top: 50px;
+  margin-bottom: 120px;
+  border-top: 0.1px solid white;
+  opacity: 0.07;
+}
+
+.podcast-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 100px;
+}
+
+.podcast-stats h1 {
+  color: #00ff88;
+  font-weight: 900;
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.podcast-stats p {
+  color: #ffffff;
+  font-size: 1rem;
+  line-height: 20px;
+  font-weight: 300;
 }
 
 /* Responsive Design */
@@ -236,14 +297,13 @@
     justify-content: center;
   }
 
-  /* Scale down the mic circle so it doesn't dominate the screen */
   .circle {
     transform: scale(0.7);
-    margin-bottom: -20px; /* Pull text up */
+    margin-bottom: -20px;
   }
 
   .bg-title {
-    font-size: 42px; /* Adjusted for mobile width */
+    font-size: 42px;
     margin-bottom: 15px;
   }
 
@@ -254,7 +314,6 @@
     margin-bottom: 40px;
   }
 
-  /* Side-by-side buttons like your screenshot */
   .bg-button-group {
     flex-direction: row;
     gap: 12px;
@@ -275,5 +334,27 @@
   .bg-btn-spotify h4,
   .bg-btn-subscribe h4 {
     font-size: 13px;
+  }
+
+  .podcast-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .about-podcast h1 {
+    font-size: 32px;
+  }
+  .about-podcast p {
+    width: 400px;
+    height: 207px;
+  }
+
+  .horizontal-rule {
+    width: 400px;
+  }
+
+  .podcast-stats {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
