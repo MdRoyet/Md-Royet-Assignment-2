@@ -269,6 +269,76 @@
   font-weight: 300;
 }
 
+/* Section 3- Why choose techwave */
+
+#section3 {
+  background-color: #230e3d;
+  width: 100%;
+  min-height: fit-content;
+  min-height: fit-content;
+  padding: 80px 200px 80px 200px;
+}
+
+#section3 h1 {
+  text-align: center;
+  font-weight: bold;
+  font-size: 3rem;
+  color: #ffffff;
+  padding: 40px;
+}
+
+.choose-box-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+
+  grid-template-areas:
+    "area1 area4"
+    "area2 area4"
+    "area3 area5";
+}
+
+.box-1 {
+  grid-area: area1;
+}
+.box-2 {
+  grid-area: area2;
+}
+.box-3 {
+  grid-area: area3;
+}
+.box-4 {
+  grid-area: area4;
+}
+.box-5 {
+  grid-area: area5;
+}
+
+.choose-box-container > div {
+  background-color: rgba(53, 17, 101, 0.4);
+  padding: 2rem;
+  border-radius: 20px;
+  color: white;
+  backdrop-filter: blur(10px);
+}
+
+.choose-box-container h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.choose-box-container p {
+  font-size: 1rem;
+  line-height: 24px;
+  font-weight: 300;
+}
+
+.choose-box-container img,
+h3,
+p {
+  padding: 16px;
+}
+
 /* Responsive Design */
 
 @media screen and (max-width: 576px) {
@@ -356,5 +426,35 @@
 
   .podcast-stats {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  #section3 {
+    width: 100%;
+  }
+
+  .choose-box-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(5, auto);
+
+    grid-template-areas:
+      "area4"
+      "area1"
+      "area2"
+      "area3"
+      "area5";
+
+    gap: 20px;
+    padding: 15px;
+  }
+
+  .choose-box-container > div {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    height: auto;
+    width: auto;
   }
 }
