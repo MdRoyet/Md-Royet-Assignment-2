@@ -195,7 +195,9 @@
 .bg-btn-spotify,
 .bg-btn-subscribe {
   justify-content: center;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .bg-btn-spotify:hover {
@@ -627,6 +629,59 @@ p {
 
 .nav-links a:hover::after {
   width: 100%;
+}
+
+.wave {
+  position: absolute;
+  top: 50%;
+  display: flex;
+  gap: 6px;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.wave span {
+  width: 6px;
+  height: 40px;
+  background: linear-gradient(to top, #fb09b4, #9100f8);
+  border-radius: 10px;
+  animation: waveAnim 1.2s ease-in-out infinite;
+  opacity: 0.8;
+}
+
+.wave span:nth-child(1) {
+  animation-delay: 0s;
+}
+.wave span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.wave span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.wave span:nth-child(4) {
+  animation-delay: 0.45s;
+}
+.wave span:nth-child(5) {
+  animation-delay: 0.6s;
+}
+
+.wave-left {
+  left: 8%;
+}
+
+.wave-right {
+  right: 8%;
+  transform: translateY(-50%) rotate(180deg);
+}
+
+@keyframes waveAnim {
+  0%,
+  100% {
+    height: 18px;
+  }
+  50% {
+    height: 48px;
+  }
 }
 
 /* Responsive Design */
